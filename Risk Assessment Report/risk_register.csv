@@ -1,0 +1,7 @@
+Risk ID,Risk Description,Likelihood,Impact,Risk Level,Mitigation
+RISK-001,Untested rollback plan may fail during incident,Medium,High,High,Test rollback on staging before release
+RISK-002,Missing API docs may cause integration issues,Medium,Medium,Medium,Complete missing endpoint descriptions
+RISK-003,Two open medium defects may affect user experience,Low,Medium,Medium,Evaluate workaround or hotfix and retest
+RISK-004,Pre-release backup not taken could cause data loss,Medium,High,High,Take and verify backup before deployment
+RISK-005,Pending technical sign-off may delay schedule,Low,Medium,Medium,Expedite review with technical lead
+RISK-006,Regression failures may indicate hidden instability,Low,Medium,Medium,Investigate root cause and rerun regression
